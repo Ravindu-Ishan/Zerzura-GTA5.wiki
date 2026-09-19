@@ -26,7 +26,7 @@ Confirm the base install is actually solid before layering anything on top — a
 The systems every other feature assumes exist: how you look, how you interact with the world, how you carry things. All of this is "install and configure," not "build from scratch."
 
 - [x] **Character creation / appearance editor** — Shipped as `z-player-charcreation` — a fully custom Next.js NUI (not qbx_core's built-in flow, `useExternalCharacters = true`), driving `illenium-appearance`'s exports for the actual body/face/tattoo data. Covers first-time creation; the mirror/clothing-store re-edit later is still open.
-- [ ] **Loading screen** *(verify current name)* — Even a simple branded one (server name, rules link, a loading tip) beats the default — and it's usually a 20-minute swap once picked.
+- [x] **Loading screen** *(verify current name)* — Even a simple branded one (server name, rules link, a loading tip) beats the default — and it's usually a 20-minute swap once picked.
 - [ ] **ox_inventory + hotbar** *(ox_ ecosystem)* — Item metadata and weight limits here are the foundation every crafting chain (drugs, parts, trucking cargo) in later phases hooks into — worth configuring weight/slot limits deliberately now.
 - [ ] **ox_target interaction** *(ox_ ecosystem)* — Drives every prop, door, and NPC interaction point you'll add later, including the admin tool in Phase 3.
 - [ ] **Phone resource** *(verify current name)* — Even bare-bones (contacts, messages, calls) — you'll wire banking, dispatch calls, and fence contacts into it in later phases, so pick one before building on top.
